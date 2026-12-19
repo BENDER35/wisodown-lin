@@ -1,5 +1,7 @@
 # wisodown-lin
 
+![Logo](logo.svg)
+
 Proyeutu **wisodown-lin**, disponible pa Linux, Windows, Android (APK) y Termux.
 
 - Códigu: https://github.com/BENDER35/wisodown-lin
